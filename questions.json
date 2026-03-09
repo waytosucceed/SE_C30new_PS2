@@ -1,0 +1,233 @@
+{
+  "heading": "SE6Area and Perimeter Mixed Questions",
+  "topics": [
+    {
+        "heading": "Area and Perimeter Mixed Questions",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A jogger runs around a rectangular park 80 m long and 50 m wide. If he completes 4 rounds, how far does he run?"],
+    "options": [
+      { "text": "1040 m" },
+      { "text": "1080 m" },
+      { "text": "1200 m" },
+      { "text": "1280 m" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["A farmer has a triangular land with a base 18 m and height 10 m. He grows wheat on the whole land. Each bag of seed covers 30 m². How many bags are required?"],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["A parallelogram-shaped field has a base 25 m and height 20 m. The farmer wants to plant flowers at $10 per m². Find the total cost."],
+    "options": [
+      { "text": "$5000" },
+      { "text": "$500" },
+      { "text": "$5200" },
+      { "text": "$400" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["A farmer has a 72 m × 40 m rectangular field. He wants to divide it into two equal parts by placing a straight fence parallel to its shorter side. How long will the fence be?"],
+    "options": [
+      { "text": "36 m" },
+      { "text": "38 m" },
+      { "text": "40 m" },
+      { "text": "80 m" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["A farmer has a 64 m × 48 m rectangular field. He wants to divide it into two equal parts by placing a straight fence parallel to its longer side. How long will the fence be?"],
+    "options": [
+      { "text": "48 m" },
+      { "text": "50 m" },
+      { "text": "60 m" },
+      { "text": "64 m" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["A rectangular hall is 28 m long and 18 m wide. It is to be carpeted at $20 per m². What will be the total cost?"],
+    "options": [
+      { "text": "$8800" },
+      { "text": "$9500" },
+      { "text": "$9600" },
+      { "text": "$10080" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["A farmer owns a square field of side 60 m. He divides the field into 4 equal square plots by putting fences inside. He also places fencing around the outer boundary. What is the total length of fencing required?"],
+    "options": [
+      { "text": "320 m" },
+      { "text": "360 m" },
+      { "text": "400 m" },
+      { "text": "420 m" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["A farmer has a 48 m by 24 m rectangular plot of land. He divides it into 6 equal rectangular plots along the length. He wants to put fencing around each smaller plot separately. How much fencing wire does he need in total?"],
+    "options": [
+      { "text": "300 m" },
+      { "text": "360 m" },
+      { "text": "378 m" },
+      { "text": "384 m" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["A farmer has a 90 m by 45 m rectangular plot of land. He divides it into 5 equal rectangular plots along the width. He wants to put fencing around each smaller plot separately. How much fencing wire does he need in total?"],
+    "options": [
+      { "text": "990 m" },
+      { "text": "950 m" },
+      { "text": "1080 m" },
+      { "text": "1125 m" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["A rectangular sheet measuring 36 cm × 24 cm is cut into small squares of sides 6 cm. How many squares can be cut from it?"],
+    "options": [
+      { "text": "20" },
+      { "text": "22" },
+      { "text": "24" },
+      { "text": "26" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["A man wants to paint a square wall of side 15 m and decorate its edges with a golden strip.<br> Painting cost = $25 per m², Golden strip cost = $20 per meter.<br> His budget is $5000. What can he afford?"],
+    "options": [
+      { "text": "Only painting" },
+      { "text": "Only golden strip" },
+      { "text": "Both painting and golden strip" },
+      { "text": "Either painting or golden strip" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["A man owns a rectangular hall of length 30 m and width 12 m. He wants to lay a carpet on the floor and also put a decorative edge along the sides.<br> Carpet cost = $40 per m², Decorative edge cost = $90 per meter.<br> His budget is $7000. What can he afford?"],
+    "options": [
+      { "text": "Only carpet" },
+      { "text": "Only decorative edge" },
+      { "text": "Both carpet and decorative edge" },
+      { "text": "Neither" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["A rectangular cloth measuring 40 cm by 24 cm is cut into small squares of side 4 cm. How many such squares can be obtained?"],
+    "options": [
+      { "text": "60" },
+      { "text": "65" },
+      { "text": "55" },
+      { "text": "50" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["A rectangular board measuring 36 cm by 25 cm is cut into squares of side 5 cm. How many squares will be there?"],
+    "options": [
+      { "text": "32" },
+      { "text": "34" },
+      { "text": "35" },
+      { "text": "36" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": ["A square ground has each side 25 m. Grass is to be grown at the rate of $5 per m². What is the total cost?"],
+    "options": [
+      { "text": "$2800" },
+      { "text": "$3000" },
+      { "text": "$3100" },
+      { "text": "$3125" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": ["A rectangular hall is 40 m long and 25 m wide. It is to be carpeted at $12 per m². What will be the total cost?"],
+    "options": [
+      { "text": "$11,000" },
+      { "text": "$11,500" },
+      { "text": "$12,000" },
+      { "text": "$12,500" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["A right-angled triangular piece of wood has sides measuring 600 cm, 800 cm, and 1000 cm. If the wood costs $100 per m², what is the total cost of the wooden piece?"],
+    "options": [
+      { "text": "$2200" },
+      { "text": "$2300" },
+      { "text": "$2400" },
+      { "text": "$2500" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": ["A right-angled triangular sheet has sides 900 cm, 1200 cm, and 1500 cm. If the material costs $180 per m², what is the total cost of the sheet?"],
+    "options": [
+      { "text": "$9500" },
+      { "text": "$9600" },
+      { "text": "$9700" },
+      { "text": "$9720" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": ["A square floor has each side 1600 cm. Tiles of size 1 m² are to be fixed on it. How many tiles are required?"],
+    "options": [
+      { "text": "250" },
+      { "text": "256" },
+      { "text": "260" },
+      { "text": "270" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["A square floor has each side 1800 cm. Tiles of size 1 m² are to be fixed on it. How many tiles are required?"],
+    "options": [
+      { "text": "300" },
+      { "text": "320" },
+      { "text": "324" },
+      { "text": "350" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+      }
+  ]
+}
